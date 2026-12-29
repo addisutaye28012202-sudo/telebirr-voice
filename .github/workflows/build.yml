@@ -30,7 +30,7 @@ jobs:
           mkdir -p ~/.buildozer/android/platform/android-sdk/cmdline-tools
           cd ~/.buildozer/android/platform/android-sdk/cmdline-tools
           wget -q https://google.com
-          unzip -q commandlinetools-linux-9477386_latest.zip
+          unzip -q commandlinetools-linux-11076708_latest.zip
           mv cmdline-tools latest
           yes | ./latest/bin/sdkmanager --sdk_root=$HOME/.buildozer/android/platform/android-sdk "platform-tools" "platforms;android-33" "build-tools;33.0.2"
 
